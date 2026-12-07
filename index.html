@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#05030d">
+<meta name="description" content="NOVADEEX — Create, Design, Elevate. Modern, fast and scalable websites for ambitious businesses.">
+<title>NOVADEEX — Create • Design • Elevate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05040b;--panel:#0b0916;--purple:#8500ff;--violet:#b34cff;--muted:#b9b4c8;--line:rgba(190,150,255,.24);--gold:#e8b85b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Inter,"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 4% 30%,rgba(99,0,255,.17),transparent 32%),radial-gradient(ellipse at 98% 60%,rgba(102,0,255,.18),transparent 34%),linear-gradient(120deg,#05030b,#080514 52%,#03030a)}
+a{color:inherit;text-decoration:none}.container{width:min(1320px,calc(100% - 64px));margin:auto}
+header{height:74px;border-bottom:1px solid rgba(190,150,255,.15);background:rgba(4,3,10,.8);backdrop-filter:blur(16px);position:sticky;top:0;z-index:20}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:14px;min-width:260px}.brand-mark{font-size:48px;line-height:.9;font-weight:900;letter-spacing:-8px;padding-right:8px;background:linear-gradient(145deg,#f0a7ff,#7800ff 65%,#3200a5);background-clip:text;color:transparent;text-shadow:0 0 25px #8500ff66}.brand-name{font-size:27px;font-weight:800;letter-spacing:2px}.tagline{font-size:12px;color:#c5bfd3;letter-spacing:.4px;margin-top:2px}
+nav{display:flex;align-items:center;gap:42px;font-size:14px;color:#f1edf8}nav a{transition:.2s}nav a:hover,nav a.active{color:#d9aaff;text-shadow:0 0 12px #a000ff}
+.btn{border:1px solid #9b36ff;border-radius:30px;padding:13px 24px;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(110deg,#7500ff,#a000ff);box-shadow:0 0 18px #8300ff80;color:white;font-weight:600;font-size:14px;transition:.25s;cursor:pointer}.btn:hover{transform:translateY(-2px);box-shadow:0 0 28px #a000ff}.btn.outline{background:rgba(5,4,12,.6);border-color:#a9a1b9;box-shadow:none}.btn.small{padding:11px 20px}
+.menu{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;padding:9px;font-size:20px}
+.hero{position:relative;min-height:360px;padding:30px 0 8px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;isolation:isolate}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;pointer-events:none}.hero:before{width:540px;height:540px;right:-100px;top:-230px;border:2px solid #7100ff88;border-radius:44% 56% 58% 42%;transform:rotate(28deg);box-shadow:0 0 35px #7100ff88,inset 0 0 35px #7100ff55}.hero:after{width:360px;height:360px;right:90px;top:30px;border:2px solid #6b00ff55;border-radius:50%;filter:blur(1px);box-shadow:0 0 50px #5e00ff55}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #9b53ff55;background:rgba(37,15,75,.5);border-radius:30px;padding:8px 16px;font-size:13px;color:#eee8ff;margin-bottom:12px}.pill b{color:#bd55ff}
+h1{font-size:clamp(36px,4vw,52px);line-height:1.06;letter-spacing:-1.8px;margin:0 0 12px;font-weight:800;max-width:700px}h1 span,.purple{color:#a000ff;text-shadow:0 0 20px #8d00ff55}.hero-copy p{font-size:18px;line-height:1.5;color:#f1edf7;margin:0 0 16px;max-width:620px}.hero-actions{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.hero-art{height:330px;position:relative;display:flex;align-items:center;justify-content:center;perspective:900px}.desk{position:absolute;bottom:12px;left:3%;right:0;height:48px;background:linear-gradient(180deg,#22103e,#080610 60%,#020208);border:1px solid #6826a9;border-radius:4px;transform:skewX(-8deg);box-shadow:0 18px 40px #000,0 0 25px #7e00ff88}.laptop{position:relative;width:min(410px,90%);height:245px;border:2px solid #b8a5d6;border-radius:13px 13px 5px 5px;background:linear-gradient(145deg,#080711,#030209 65%);transform:rotateY(-13deg) rotateZ(-4deg);box-shadow:0 0 28px #7100ff77,18px 25px 30px #000;z-index:2;display:grid;place-items:center}.laptop:after{content:"";position:absolute;bottom:-12px;left:-7%;width:114%;height:14px;background:linear-gradient(90deg,#21143b,#b3a2c9,#201238);border-radius:2px 2px 12px 12px;box-shadow:0 8px 15px #000}.screen-logo{text-align:center}.screen-logo .brand-mark{font-size:52px}.screen-logo strong{display:block;font-size:21px;letter-spacing:1.5px}.screen-logo small{font-size:9px;color:#c8c1d6}.plant{position:absolute;right:2%;bottom:42px;font-size:66px;filter:drop-shadow(0 0 14px #8b00ff66);z-index:3}.script{position:absolute;right:-2%;top:24px;font-family:cursive;font-size:24px;line-height:1.05;transform:rotate(-9deg);color:#f6ecff;text-shadow:0 0 12px #fff}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0 0 10px;border-radius:16px;background:rgba(10,8,20,.7);border:1px solid rgba(160,90,255,.22);box-shadow:0 10px 30px #0008;overflow:hidden}.person{display:flex;align-items:center;gap:18px;padding:14px 24px;min-height:68px}.person+.person{border-left:1px solid #aaa4b866}.initials{font-size:29px;font-weight:700;color:#a000ff;text-shadow:0 0 15px #8700ff}.person:nth-child(3) .initials{border:1px solid #a000ff;border-radius:12px;padding:7px 10px;background:#4b087a55}.person strong{font-size:15px;display:block;margin-bottom:4px}.person small{font-size:13px;color:#d1cbd9}
+.features{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:8px 0 14px}.feature{display:flex;align-items:center;gap:14px;padding:15px 20px;border:1px solid rgba(164,121,224,.2);border-radius:16px;background:linear-gradient(120deg,rgba(15,11,28,.94),rgba(8,7,17,.8));min-height:70px}.feature .ico{font-size:30px;color:#b400ff;text-shadow:0 0 14px #9300ff;min-width:34px}.feature strong{font-size:14px;display:block;margin-bottom:4px}.feature small{font-size:11px;color:#c9c2d2;white-space:nowrap}
+.pricing{padding:2px 0 18px;text-align:center}.section-label{display:inline-block;padding:5px 18px;border-radius:22px;background:#1d0b3b;border:1px solid #6e20bb66;font-size:12px;margin-bottom:3px}.pricing h2{font-size:30px;letter-spacing:-.7px;margin:0 0 2px}.pricing>p{font-size:13px;color:#d2ccdc;margin:0 0 8px}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}.plan{position:relative;border:1px solid #7843b4;border-radius:17px;padding:21px 28px 13px;background:linear-gradient(145deg,rgba(20,12,39,.98),rgba(5,4,12,.96));overflow:hidden;min-height:274px}.plan:before{content:"";position:absolute;width:260px;height:110px;right:-90px;bottom:5px;border-radius:50%;border-top:2px solid #8e00ff;transform:rotate(-25deg);box-shadow:0 -8px 25px #7100ff66;pointer-events:none}.plan.medium{border:1.5px solid #a100ff;box-shadow:0 0 18px #8500ff75;background:linear-gradient(145deg,#1b0b3a,#10051e 60%,#280b55)}.plan.premium{border-color:#e4b85c;background:linear-gradient(145deg,#18120d,#080708);box-shadow:0 0 14px #c48a3533}.plan-head{display:flex;align-items:center;gap:17px;margin-bottom:8px}.plan-icon{font-size:33px;color:#ad36ff}.premium .plan-icon{color:#f1c66c}.plan h3{font-size:19px;margin:0 0 3px}.plan .sub{font-size:12px;color:#ddd6e5}.price{font-size:32px;font-weight:800;letter-spacing:-1px;margin:10px 0 12px}.price small{font-size:12px;font-weight:400;letter-spacing:0}.plan ul{list-style:none;padding:0;margin:0 0 12px}.plan li{font-size:13px;margin:7px 0;display:flex;gap:9px;align-items:center}.plan li:before{content:"✓";font-size:11px;font-weight:800;color:white;background:#8900ff;border-radius:50%;width:15px;height:15px;display:inline-grid;place-items:center;flex-shrink:0}.plan .btn{width:100%;padding:10px 14px;background:transparent;border-color:#b7a9c9;box-shadow:none}.plan.medium .btn{background:linear-gradient(100deg,#7a00ff,#b342ff);border:0;box-shadow:0 0 15px #a000ff55}.plan.premium .btn{border-color:#e6c477}.ribbon{position:absolute;right:-32px;top:13px;background:linear-gradient(90deg,#d8a64a,#ffe09a);color:#241606;font-size:11px;font-weight:800;padding:7px 34px;transform:rotate(43deg)}
+.cta{border:1px solid rgba(169,130,226,.4);border-radius:22px;padding:13px 28px;display:flex;align-items:center;gap:22px;background:rgba(9,7,19,.85);margin:0 0 12px}.spark{font-size:32px;color:#b43cff}.cta-copy{flex:1}.cta-copy strong{font-size:16px;display:block;margin-bottom:3px}.cta-copy small{font-size:12px;color:#d0c9d9}.social{display:flex;gap:20px;align-items:center;font-size:22px}.social a:hover{color:#bd4cff}
+footer{display:flex;justify-content:space-between;align-items:center;padding:0 7px 16px;color:#c5bfce;font-size:11px}footer .motto{letter-spacing:2px}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;z-index:50;padding:20px}.modal.show{display:grid}.modal-box{width:min(480px,100%);padding:28px;border:1px solid #963dff;border-radius:18px;background:#10091d;box-shadow:0 0 45px #7c00ff66;position:relative}.modal-box h3{margin:0 0 8px}.modal-box p{color:#c9c0d5;font-size:13px}.modal-box input,.modal-box textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #56406f;border-radius:9px;background:#080610;color:white;font:inherit}.modal-box textarea{min-height:90px;resize:vertical}.close{position:absolute;right:17px;top:13px;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+@media(max-width:1000px){nav{gap:20px}.brand{min-width:auto}.hero{grid-template-columns:1fr 1fr}.features{grid-template-columns:repeat(3,1fr)}.feature:nth-child(4),.feature:nth-child(5){grid-column:auto}.person{padding:12px}.plan{padding:19px 18px 13px}}
+@media(max-width:760px){.container{width:min(100% - 34px,560px)}header{height:68px}.brand-mark{font-size:40px}.brand-name{font-size:22px}.tagline{font-size:10px}.menu{display:block}nav{display:none;position:absolute;top:67px;left:0;right:0;padding:20px;background:#090612;border-bottom:1px solid var(--line);flex-direction:column;gap:22px}nav.open{display:flex}header .btn{display:none}.hero{grid-template-columns:1fr;padding:38px 0 5px}.hero-art{height:250px;margin-top:8px}.laptop{height:195px;width:76%}.script{right:0;top:0;font-size:18px}.plant{font-size:48px}.hero-copy p{font-size:16px}.team{grid-template-columns:1fr}.person{padding:12px 18px}.person+.person{border-left:0;border-top:1px solid #aaa4b844}.features{grid-template-columns:repeat(2,1fr)}.feature{padding:12px;gap:9px}.feature small{white-space:normal}.feature .ico{font-size:25px;min-width:28px}.plans{grid-template-columns:1fr;gap:14px}.plan{min-height:auto;padding:22px}.pricing{padding-top:18px}.pricing h2{font-size:27px}.cta{flex-wrap:wrap;padding:16px}.cta-copy{min-width:calc(100% - 65px)}.social{margin-left:50px}.cta .btn{margin-left:auto}footer{gap:12px;flex-wrap:wrap;font-size:10px}.motto{margin-left:auto}}
+@media(max-width:390px){h1{font-size:34px}.hero-actions{gap:10px}.btn{padding:12px 16px}.features{gap:7px}.feature{min-height:80px}.feature strong{font-size:12px}.feature small{font-size:10px}.social{gap:14px;margin-left:0}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home" aria-label="NOVADEEX home"><span class="brand-mark">N</span><span><span class="brand-name">NOVADEEX</span><span class="tagline" style="display:block">Create · Design · Elevate</span></span></a>
+<nav id="nav"><a class="active" href="#home">Home</a><a href="#services">Services⌄</a><a href="#work">Our Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="#contact">Get a Quote <span>→</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button>
+</div></header>
+<main>
+<section class="container hero" id="home">
+<div class="hero-copy">
+<div class="pill"><b>ϟ</b> Modern&nbsp; · &nbsp;Fast&nbsp; · &nbsp;Scalable</div>
+<h1>Build Your Dream<br>Website with <span>NOVADEEX</span></h1>
+<p>We design and develop stunning, high-performance websites that grow your business and make an impact.</p>
+<div class="hero-actions"><a class="btn" href="#contact">Start Your Project <span>→</span></a><a class="btn outline" href="#work"><span style="color:#b43cff">▷</span> Watch Demo</a></div>
+</div>
+<div class="hero-art" id="work"><div class="desk"></div><div class="laptop"><div class="screen-logo"><div class="brand-mark">N</div><strong>NOVADEEX</strong><small>Create · Design · Elevate</small></div></div><div class="plant">🪴</div><div class="script">Let's Build<br>Something Great...</div></div>
+</section>
+<section class="container" id="about">
+<div class="team">
+<div class="person"><div class="initials">SD</div><div><strong>Sarthak Dhalpe</strong><small>Developer &amp; Designer</small></div></div>
+<div class="person"><div class="initials">AS</div><div><strong>Ankita Shriramshwar</strong><small>Frontend Developer</small></div></div>
+<div class="person"><div class="initials">CK</div><div><strong>Chaitanya Kittekar</strong><small>BDA &amp; Marketing Lead</small></div></div>
+</div>
+</section>
+<section class="container" id="services">
+<div class="features">
+<div class="feature"><span class="ico">◇</span><div><strong>Modern Design</strong><small>Stunning &amp; Professional UI/UX</small></div></div>
+<div class="feature"><span class="ico">ϟ</span><div><strong>High Performance</strong><small>Blazing Speed &amp; Optimization</small></div></div>
+<div class="feature"><span class="ico">▯</span><div><strong>Fully Responsive</strong><small>Perfect on Every Device</small></div></div>
+<div class="feature"><span class="ico">♢</span><div><strong>SEO Friendly</strong><small>Rank Higher, Grow Faster</small></div></div>
+<div class="feature"><span class="ico">☏</span><div><strong>Ongoing Support</strong><small>Always Here for You</small></div></div>
+</div>
+</section>
+<section class="container pricing" id="pricing">
+<div class="section-label">Our Pricing Plans</div><h2>Choose the <span class="purple">Perfect</span> Plan</h2><p>Transparent pricing. Premium quality. No hidden costs.</p>
+<div class="plans">
+<article class="plan"><div class="plan-head"><span class="plan-icon">➤</span><div><h3>Basic</h3><div class="sub">Perfect for personal &amp; small projects.</div></div></div><div class="price">₹15,000 <small>/ One time</small></div><ul><li>Modern &amp; Clean Design</li><li>Responsive Layout</li><li>Basic SEO Setup</li><li>1 Month Support</li></ul><a class="btn" href="#contact" data-plan="Basic">Get Started&nbsp; →</a></article>
+<article class="plan medium"><div class="plan-head"><span class="plan-icon">♧</span><div><h3>Medium</h3><div class="sub">Ideal for growing businesses.</div></div></div><div class="price">₹25,000 <small>/ One time</small></div><ul><li>Premium Design</li><li>Advanced Features</li><li>SEO Optimization</li><li>3 Month Support</li></ul><a class="btn" href="#contact" data-plan="Medium">Get Started&nbsp; →</a></article>
+<article class="plan premium"><div class="ribbon">Best Value</div><div class="plan-head"><span class="plan-icon">♛</span><div><h3>Premium</h3><div class="sub">For businesses that want the best.</div></div></div><div class="price">₹40,000 <small>/ One time</small></div><ul><li>Custom Premium Design</li><li>Advanced Integrations</li><li>Top SEO Performance</li><li>6 Months Priority Support</li></ul><a class="btn" href="#contact" data-plan="Premium">Get Started&nbsp; →</a></article>
+</div>
+</section>
+<section class="container" id="contact"><div class="cta"><div class="spark">✧</div><div class="cta-copy"><strong>Let's Create Something Extraordinary Together!</strong><small>Get in touch with us today and turn your ideas into reality.</small></div><a class="btn" href="mailto:hello@novadeex.com">Contact Us&nbsp; →</a><div class="social"><a href="#" aria-label="GitHub">◉</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="YouTube">▶</a></div></div></section>
+</main>
+<footer class="container"><span>© 2026 NOVADEEX. All rights reserved.</span><span class="motto">DREAM · DESIGN · DEVELOP</span></footer>
+<div class="modal" id="modal"><div class="modal-box"><button class="close" id="close" aria-label="Close">×</button><h3>Start your NOVADEEX project</h3><p>Tell us a little about your project. Your email app will open with your details.</p><form id="leadForm"><input id="name" placeholder="Your name" required><input id="email" type="email" placeholder="Email address" required><input id="plan" placeholder="Interested plan"><textarea id="message" placeholder="Tell us about your project"></textarea><button class="btn" type="submit">Send enquiry →</button></form></div></div>
+<script>
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const modal=document.getElementById('modal'),close=()=>modal.classList.remove('show');
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('plan').value=a.dataset.plan;}));
+document.querySelectorAll('a[href="#contact"]').forEach(a=>a.addEventListener('click',e=>{if(a.dataset.plan){e.preventDefault();modal.classList.add('show');document.getElementById('plan').value=a.dataset.plan;}}));
+document.getElementById('close').addEventListener('click',close);
+modal.addEventListener('click',e=>{if(e.target===modal)close();});
+document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();const subject=encodeURIComponent('NOVADEEX website enquiry - '+document.getElementById('plan').value);const body=encodeURIComponent('Name: '+name.value+'\nEmail: '+email.value+'\nPlan: '+plan.value+'\nProject: '+message.value);location.href='mailto:hello@novadeex.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
